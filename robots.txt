@@ -1,0 +1,5 @@
+# Public image URLs only. Access control remains enforced by the image handlers.
+User-agent: *
+Allow: /file/
+Allow: /api/font-finder/image/
+Disallow: /
